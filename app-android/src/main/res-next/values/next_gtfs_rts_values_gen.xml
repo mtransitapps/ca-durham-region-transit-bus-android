@@ -3,10 +3,10 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation,TypographyDashes,Typos">
     <bool name="next_gtfs_rts_schedule_available">true</bool>
     <bool name="next_gtfs_rts_frequency_available">false</bool>
-    <string name="next_gtfs_rts_area_min_lat">43.785544</string>
+    <string name="next_gtfs_rts_area_min_lat">43.774202</string>
     <string name="next_gtfs_rts_area_max_lat">44.43565000000001</string>
-    <string name="next_gtfs_rts_area_min_lng">-79.19394</string>
+    <string name="next_gtfs_rts_area_min_lng">-79.258755</string>
     <string name="next_gtfs_rts_area_max_lng">-78.580493</string>
-    <integer name="next_gtfs_rts_first_departure_in_sec">1797842760</integer><!-- 2026/12/21 03:46:00 EST -->
-    <integer name="next_gtfs_rts_last_departure_in_sec">1799059800</integer><!-- 2027/01/04 05:50:00 EST -->
+    <integer name="next_gtfs_rts_first_departure_in_sec">1799043300</integer><!-- 2027/01/04 01:15:00 EST -->
+    <integer name="next_gtfs_rts_last_departure_in_sec">1803293400</integer><!-- 2027/02/22 05:50:00 EST -->
 </resources>
